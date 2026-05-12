@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Blog Website</title>
+
+    <style>
+
+        body{
+            font-family: Arial;
+            background-color: #f4f4f4;
+            margin: 0;
+            padding: 0;
+        }
+
+        .navbar{
+            background-color: #333;
+            padding: 15px;
+        }
+
+        .navbar a{
+            color: white;
+            text-decoration: none;
+            margin-right: 20px;
+            font-size: 18px;
+        }
+
+        .navbar a:hover{
+            color: #ffd369;
+        }
+
+        .container{
+            width: 80%;
+            margin: auto;
+            background: white;
+            padding: 20px;
+            margin-top: 30px;
+            border-radius: 10px;
+        }
+
+        h1,h2{
+            color: #333;
+        }
+
+        footer{
+            text-align: center;
+            padding: 15px;
+            margin-top: 30px;
+            background-color: #333;
+            color: white;
+        }
+
+        .blog-box{
+            background-color: #fafafa;
+            padding: 15px;
+            margin-bottom: 15px;
+            border-radius: 8px;
+            border-left: 5px solid #333;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+<div class="navbar">
+    <a href="/">Home</a>
+    <a href="/users/">Users</a>
+    <a href="/blogs/">Blogs</a>
+    <a href="/comments/">Comments</a>
+    <a href="/categories/">Categories</a>
+</div>
+
+<div class="container">
+
+    <h1>Blog Website</h1>
+
+    {% block content %}
+    {% endblock %}
+
+</div>
+
+<footer>
+    © 2026 BlogWebsite | Developed by Ghadeer
+</footer>
+
+</body>
+</html>
+
+
+
+
+
